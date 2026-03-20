@@ -1,0 +1,12 @@
+
+---
+
+### `requirements.txt` adapté à ton projet
+torch>=2.1.0
+torchvision>=0.18.0
+matplotlib>=3.7.0
+Pillow>=10.0.0
+numpy>=1.25.0
+tqdm>=4.66.0
+icrawler>=0.6.4
+torchinfo>=1.8.0
