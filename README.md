@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 Mini Projet Deep Learning – Classification de voitures
 
 ## 📌 Objectif
@@ -174,3 +175,7 @@ data/
 ## 📎 Auteur
 
 Projet réalisé dans un objectif d’apprentissage du Deep Learning appliqué à la vision par ordinateur.
+=======
+# mini_car_classification
+Mini projet Deep Learning pour classifier 4 marques de voitures via PyTorch et CNN personnalisée.
+>>>>>>> 8888e69fdb29853ec7d7378093c3e723b6c6670a
