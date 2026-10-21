@@ -1,7 +1,3 @@
-
----
-
-### `requirements.txt` adapté à ton projet
 torch>=2.1.0
 torchvision>=0.18.0
 matplotlib>=3.7.0

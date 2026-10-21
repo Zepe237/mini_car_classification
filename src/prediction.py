@@ -15,9 +15,14 @@ N_SAMPLES = 8
 NUM_CLASSES = 4  # BMW, Mercedes, Tesla, Toyota
 
 # ======= Transformations =======
+# Same preprocessing as the test set during training (see dataset.py)
 transform = transforms.Compose([
     transforms.Resize((224,224)),
     transforms.ToTensor(),
+    transforms.Normalize(
+        mean=[0.485, 0.456, 0.406],
+        std=[0.229, 0.224, 0.225]
+    ),
 ])
 
 # ======= Charger model_2: BaseModel =======
